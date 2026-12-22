@@ -1,0 +1,1 @@
+{ "name": "srk-quant-tests", "private": true, "scripts": { "test": "node tests/test.js" } }

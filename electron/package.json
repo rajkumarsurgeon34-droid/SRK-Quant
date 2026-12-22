@@ -1,0 +1,20 @@
+{
+  "name": "srk-quant",
+  "productName": "SRK Quant",
+  "version": "1.0.0",
+  "description": "SRK Quant — trading maths for NSE & BSE (Dr. M. Rajkumar · ShazVerse Technologies)",
+  "author": "Dr. M. Rajkumar",
+  "main": "main.js",
+  "scripts": { "start": "electron .", "dist": "electron-builder --win nsis portable --publish never" },
+  "devDependencies": { "electron": "^33.2.0", "electron-builder": "^25.1.8" },
+  "build": {
+    "appId": "com.shazverse.srkquant",
+    "productName": "SRK Quant",
+    "files": ["main.js", "preload.js", "icon.png", "www/**/*"],
+    "win": { "icon": "icon.png", "artifactName": "SRK-Quant-${arch}-${target}.${ext}" },
+    "nsis": { "oneClick": false, "allowToChangeInstallationDirectory": true, "createDesktopShortcut": true, "shortcutName": "SRK Quant", "artifactName": "SRK-Quant-Setup.${ext}" },
+    "portable": { "artifactName": "SRK-Quant-Portable.${ext}" },
+    "publish": null
+  },
+  "repository": { "type": "git", "url": "https://github.com/rajkumarsurgeon34-droid/SRK-Quant" }
+}

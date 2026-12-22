@@ -1,0 +1,1 @@
+{ "appId": "com.shazverse.srkquant", "appName": "SRK Quant", "webDir": "www", "android": { "backgroundColor": "#0b1220" }, "plugins": { "CapacitorHttp": { "enabled": true } } }
